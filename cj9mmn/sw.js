@@ -1,5 +1,5 @@
 // Service Worker for Stroop Task PWA
-const CACHE_NAME = 'stroop-task-v4.1.1-gate1';
+const CACHE_NAME = 'stroop-task-v4.1.1-gate2';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
